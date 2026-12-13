@@ -1,6 +1,6 @@
 import { headers } from "next/headers";
 
-const paths = ["/", "/projects/finance-bot", "/projects/work-report-bot", "/projects/kabisat", "/projects/geprek-ajo"];
+const paths = ["/", "/projects/blastdesk", "/projects/latihan-cpns", "/projects/finance-bot", "/projects/kabisat", "/projects/geprek-ajo"];
 
 function siteUrl(host: string | null) {
   const safeHost = host?.replace(/[^a-zA-Z0-9.:-]/g, "") || "localhost";
