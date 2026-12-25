@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return [{ source: "/projects/blastdesk", destination: "/projects/nefblast", permanent: true }];
+  },
 };
 
 export default nextConfig;

@@ -9,12 +9,10 @@ Portfolio personal untuk Nabil Falah, dibuat dengan React/Vinext dan Tailwind CS
 3. Jalankan `npm run dev`.
 4. Buka alamat lokal yang ditampilkan di terminal (biasanya `http://localhost:5173`).
 
-## Screenshot project
+## Mengubah isi portfolio
 
-Simpan screenshot di folder `public/images/` dengan nama berikut:
+Semua data project ada di `lib/projects.ts`. Halaman utama, halaman detail, dan sitemap membaca dari file itu, jadi menambah project cukup dengan menambah satu entri.
 
-- `finance-bot-1.jpg` dan `finance-bot-2.jpg` — format portrait, ideal 9:16.
-- `report-bot-1.jpg` dan `report-bot-2.jpg` — format portrait, ideal 9:16.
-- `kabisat-1.jpg` dan `kabisat-2.jpg` — format landscape, ideal 16:9.
+Simpan gambar di `public/images/` (format `.webp`, lebar maksimal 1600px) lalu tulis path-nya di entri project.
 
-Jika gambar belum tersedia, halaman detail tetap menampilkan placeholder dengan ukuran yang sesuai. Data portfolio utama dapat diedit dari `app/page.tsx`, sedangkan isi detail project ada di `app/projects/[slug]/page.tsx`.
+Foto profil opsional: `public/images/nabil.jpg`. Jika tidak ada, yang tampil inisial "NF".
