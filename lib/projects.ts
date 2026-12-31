@@ -5,7 +5,7 @@ export type Localized = { id: string; en: string };
 export type ProjectDetail = {
   kind: Localized; intro: Localized; problem: Localized; solution: Localized; flow: Localized[];
   tools: string[]; orientation: "portrait" | "landscape"; images: string[];
-  workflow?: string | Localized; documents?: { label: Localized; href: string }[];
+  workflow?: string | Localized; features?: Localized; documents?: { label: Localized; href: string }[];
   desktopImages?: string[]; mobileImages?: string[];
 };
 export type Project = {
@@ -84,7 +84,8 @@ export const projects: Project[] = [
       images: [
         "/images/nefblast-thumbnail.webp"
       ],
-      workflow: { id: "/images/workflow-nefblast-id.svg", en: "/images/workflow-nefblast-en.svg" }
+      workflow: { id: "/images/workflow-nefblast-id.svg", en: "/images/workflow-nefblast-en.svg" },
+      features: { id: "/images/features-nefblast-id.svg", en: "/images/features-nefblast-en.svg" }
     }
   },
   {

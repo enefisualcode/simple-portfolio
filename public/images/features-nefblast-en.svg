@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 910" width="720" height="910" font-family="Arial,sans-serif" role="img" aria-labelledby="t">
+<title id="t">What NefBlast can do</title>
+<rect width="720" height="910" fill="#f4f5f7"/>
+<text x="360" y="52" font-size="22" font-weight="700" letter-spacing="3" fill="#0b7f5e" text-anchor="middle">FEATURES</text>
+<text x="360" y="100" font-size="34" font-weight="700" fill="#0d1117" text-anchor="middle">What NefBlast can do</text>
+<path d="M360 485C360 417.5 185 417.5 185 350" fill="none" stroke="#0b7f5e" stroke-width="6" stroke-linecap="round"/>
+<path d="M360 485C360 417.5 535 417.5 535 350" fill="none" stroke="#1d5fc4" stroke-width="6" stroke-linecap="round"/>
+<path d="M360 485C360 552.5 535 552.5 535 620" fill="none" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+<path d="M360 485C360 552.5 185 552.5 185 620" fill="none" stroke="#7a3db8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="360" cy="485" r="98" fill="#0d1117"/>
+<text x="360" y="481" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">NefBlast</text>
+<text x="360" y="517" font-size="26" fill="#cfd5de" text-anchor="middle">features</text>
+<rect x="20" y="130" width="330" height="220" rx="22" fill="#fff" stroke="#0b7f5e" stroke-width="3"/>
+<rect x="36" y="146" width="298" height="52" rx="26" fill="#0b7f5e"/>
+<text x="185" y="182" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Link &amp; contacts</text>
+<circle cx="50" cy="234" r="6" fill="#0b7f5e"/><text x="66" y="242" font-size="25" fill="#0d1117">Link with a QR code</text>
+<circle cx="50" cy="274" r="6" fill="#0b7f5e"/><text x="66" y="282" font-size="25" fill="#0d1117">Import CSV contacts</text>
+<circle cx="50" cy="314" r="6" fill="#0b7f5e"/><text x="66" y="322" font-size="25" fill="#0d1117">Choose data columns</text>
+<rect x="370" y="130" width="330" height="220" rx="22" fill="#fff" stroke="#1d5fc4" stroke-width="3"/>
+<rect x="386" y="146" width="298" height="52" rx="26" fill="#1d5fc4"/>
+<text x="535" y="182" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Messages</text>
+<circle cx="400" cy="234" r="6" fill="#1d5fc4"/><text x="416" y="242" font-size="25" fill="#0d1117">Text or image</text>
+<circle cx="400" cy="274" r="6" fill="#1d5fc4"/><text x="416" y="282" font-size="25" fill="#0d1117">Personalize {nama}</text>
+<text x="416" y="322" font-size="25" fill="#0d1117">for each contact</text>
+<rect x="370" y="620" width="330" height="220" rx="22" fill="#fff" stroke="#b45309" stroke-width="3"/>
+<rect x="386" y="636" width="298" height="52" rx="26" fill="#b45309"/>
+<text x="535" y="672" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Delivery</text>
+<circle cx="400" cy="724" r="6" fill="#b45309"/><text x="416" y="732" font-size="25" fill="#0d1117">Scheduled sending</text>
+<circle cx="400" cy="764" r="6" fill="#b45309"/><text x="416" y="772" font-size="25" fill="#0d1117">Random delays</text>
+<circle cx="400" cy="804" r="6" fill="#b45309"/><text x="416" y="812" font-size="25" fill="#0d1117">Pause or stop</text>
+<rect x="20" y="620" width="330" height="220" rx="22" fill="#fff" stroke="#7a3db8" stroke-width="3"/>
+<rect x="36" y="636" width="298" height="52" rx="26" fill="#7a3db8"/>
+<text x="185" y="672" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Monitoring</text>
+<circle cx="50" cy="724" r="6" fill="#7a3db8"/><text x="66" y="732" font-size="25" fill="#0d1117">Sending progress</text>
+<circle cx="50" cy="764" r="6" fill="#7a3db8"/><text x="66" y="772" font-size="25" fill="#0d1117">See what failed</text>
+<circle cx="50" cy="804" r="6" fill="#7a3db8"/><text x="66" y="812" font-size="25" fill="#0d1117">Retry sending</text>
+<text x="360" y="885" font-size="22" fill="#5b6472" text-anchor="middle">Random delays help lower the risk of a block.</text>
+</svg>
