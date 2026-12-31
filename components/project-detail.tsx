@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { Localized, Project } from "../lib/projects";
 import { useLanguage } from "./language-provider";
+import { SiteFooter } from "./site-footer";
 import { ThemeToggle } from "./theme-toggle";
 
 const copy = {
@@ -22,7 +23,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
   const text = (value: Localized) => value[language];
   const labels = copy[language];
 
-  return <main className="detail" lang={language}>
+  return <><main className="detail" lang={language}>
     <header className="detail-nav">
       <Link className="back" href="/#portfolio">← {labels.back}</Link>
       <div className="detail-actions">
@@ -54,5 +55,5 @@ export default function ProjectDetail({ project }: { project: Project }) {
     <section><p className="eyebrow">{labels.tools}</p><ul className="ptags">{p.tools.map((tool) => <li key={tool}>{tool}</li>)}</ul></section>
     {p.documents && <section><p className="eyebrow">{labels.documentation}</p><div className="docs">{p.documents.map((doc) => <a href={doc.href} target="_blank" rel="noreferrer" key={doc.href}><span>{text(doc.label)}</span><b>PDF ↗</b></a>)}</div></section>}
     <section className="detail-contact"><p>{labels.similar}</p><a className="cta" href="https://wa.me/6281292231528" target="_blank" rel="noreferrer">{labels.discuss} ↗</a></section>
-  </main>;
+  </main><SiteFooter /></>;
 }
