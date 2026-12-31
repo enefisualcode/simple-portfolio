@@ -9,7 +9,7 @@ export type ProjectDetail = {
   desktopImages?: string[]; mobileImages?: string[];
 };
 export type Project = {
-  slug: string; title: string; description: string; metaDescription: string; tags: string[];
+  slug: string; title: string; benefit: Localized; description: string; metaDescription: string; tags: string[];
   cats: Category[]; status: Status; image: string; live: string; liveLabel: string; detail: ProjectDetail;
 };
 
@@ -17,6 +17,7 @@ export const projects: Project[] = [
   {
     slug: "nefblast",
     title: "NefBlast: WhatsApp Message Dashboard",
+    benefit: { id: "Kirim promo ke banyak pelanggan WhatsApp tanpa mengetik satu per satu.", en: "Send promos to many WhatsApp customers without typing them one by one." },
     description: "A web app for managing WhatsApp bulk messaging: link a device by QR code, import contacts from CSV, personalize each message, and send with safe delays while tracking progress.",
     metaDescription: "Dashboard web untuk mengelola pengiriman pesan WhatsApp massal dengan jeda aman dan pemantauan progres.",
     tags: [
@@ -88,6 +89,7 @@ export const projects: Project[] = [
   {
     slug: "latihan-cpns",
     title: "Latihan CPNS: Free SKD Tryout App",
+    benefit: { id: "Latihan soal CPNS gratis dengan timer dan pembahasan, kapan saja.", en: "Practice for the CPNS exam for free, with a timer and explanations, any time." },
     description: "A free CPNS exam practice platform with 11 tryout packages of 110 questions, a 100-minute CAT-style timer, explanations for every question, and progress tracking.",
     metaDescription: "Aplikasi latihan SKD CPNS gratis dengan timer CAT, pembahasan, dan pelacakan progres.",
     tags: [
@@ -159,6 +161,7 @@ export const projects: Project[] = [
   {
     slug: "finance-bot",
     title: "Personal Finance Telegram Bot",
+    benefit: { id: "Catat pemasukan dan pengeluaran cukup lewat chat Telegram.", en: "Record income and expenses just by chatting on Telegram." },
     description: "A Telegram bot for recording income and expenses faster. Data is saved to Google Sheets and monitored through a simple web dashboard.",
     metaDescription: "Telegram bot untuk mencatat pemasukan dan pengeluaran yang terhubung ke Google Sheets dan dashboard.",
     tags: [
@@ -244,6 +247,7 @@ export const projects: Project[] = [
   {
     slug: "tbr-performance",
     title: "TBR Performance Dashboard",
+    benefit: { id: "Pantau pencapaian dan kunjungan tim dari satu dashboard.", en: "Track your team's closings and visits from one dashboard." },
     description: "A multi-staff dashboard for recording closings, visit documentation, rankings, and supervisor monitoring in one workflow.",
     metaDescription: "Dashboard multi-staff untuk pencatatan closing, kunjungan, ranking, dan monitoring supervisor.",
     tags: [
@@ -327,6 +331,7 @@ export const projects: Project[] = [
   {
     slug: "kabisat",
     title: "KABISAT Alumni Website",
+    benefit: { id: "Informasi, kegiatan, dan struktur komunitas alumni di satu website.", en: "Alumni community news, events, and structure on one website." },
     description: "An alumni website for KABISAT 07, presenting community information, organization structure, programs, events, and alumni activities.",
     metaDescription: "Website komunitas alumni dengan informasi organisasi, agenda, dan kegiatan.",
     tags: [
@@ -396,6 +401,7 @@ export const projects: Project[] = [
   {
     slug: "maulid-kabisat",
     title: "Undangan Maulid KABISAT",
+    benefit: { id: "Undangan acara digital yang mudah dibagikan lewat tautan.", en: "A digital event invitation that is easy to share as a link." },
     description: "A digital invitation for KABISAT 07's commemoration of the Prophet Muhammad's birthday.",
     metaDescription: "Undangan digital peringatan Maulid Nabi Muhammad SAW oleh KABISAT Angkatan Tujuh.",
     tags: [
@@ -459,6 +465,7 @@ export const projects: Project[] = [
   {
     slug: "geprek-ajo",
     title: "AJO Ayam Geprek Partnership Website",
+    benefit: { id: "Calon mitra bisa memahami paket usaha lalu langsung bertanya lewat WhatsApp.", en: "Prospective partners can understand the package and ask right away on WhatsApp." },
     description: "A partnership landing page for AJO Ayam Geprek, explaining the Rp9 million starter package, inclusions, onboarding flow, FAQ, and WhatsApp CTA.",
     metaDescription: "Landing page kemitraan F&B dengan informasi paket usaha dan CTA WhatsApp.",
     tags: [

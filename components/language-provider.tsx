@@ -7,7 +7,7 @@ type LanguageContextValue = { language: Language; setLanguage: (language: Langua
 const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguageState] = useState<Language>("en");
+  const [language, setLanguageState] = useState<Language>("id");
   const setLanguage = (next: Language) => {
     setLanguageState(next);
     window.localStorage.setItem("portfolio-language", next);
@@ -21,6 +21,8 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
       setLanguageState(saved);
     }
   }, []);
+
+  useEffect(() => { document.documentElement.lang = language; }, [language]);
 
   return <LanguageContext.Provider value={{ language, setLanguage }}>{children}</LanguageContext.Provider>;
 }

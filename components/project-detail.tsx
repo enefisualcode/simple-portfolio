@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import type { Localized, Project } from "../lib/projects";
+import { whatsappLink } from "../lib/contact";
 import { useLanguage } from "./language-provider";
+import { LanguageToggle } from "./language-toggle";
 import { SiteFooter } from "./site-footer";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -18,7 +20,7 @@ function Gallery({ label, images, orientation }: { label: string; images: string
 }
 
 export default function ProjectDetail({ project }: { project: Project }) {
-  const { language, setLanguage } = useLanguage();
+  const { language } = useLanguage();
   const p = project.detail;
   const text = (value: Localized) => value[language];
   const labels = copy[language];
@@ -27,7 +29,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
     <header className="detail-nav">
       <Link className="back" href="/#portfolio">← {labels.back}</Link>
       <div className="detail-actions">
-        <div className="lang" role="group" aria-label="Language">{(["id", "en"] as const).map((l) => <button key={l} type="button" aria-pressed={language === l} onClick={() => setLanguage(l)}>{l.toUpperCase()}</button>)}</div>
+        <LanguageToggle />
         <ThemeToggle />
       </div>
     </header>
@@ -54,6 +56,6 @@ export default function ProjectDetail({ project }: { project: Project }) {
     {p.workflow && <section><p className="eyebrow">{labels.workflow}</p><h2>{labels.system}</h2><img className="workflow" src={p.workflow} alt={`${labels.system}: ${project.title}`} /></section>}
     <section><p className="eyebrow">{labels.tools}</p><ul className="ptags">{p.tools.map((tool) => <li key={tool}>{tool}</li>)}</ul></section>
     {p.documents && <section><p className="eyebrow">{labels.documentation}</p><div className="docs">{p.documents.map((doc) => <a href={doc.href} target="_blank" rel="noreferrer" key={doc.href}><span>{text(doc.label)}</span><b>PDF ↗</b></a>)}</div></section>}
-    <section className="detail-contact"><p>{labels.similar}</p><a className="cta" href="https://wa.me/6281292231528" target="_blank" rel="noreferrer">{labels.discuss} ↗</a></section>
+    <section className="detail-contact"><p>{labels.similar}</p><a className="cta" href={whatsappLink(language, project.title)} target="_blank" rel="noreferrer">{labels.discuss} ↗</a></section>
   </main><SiteFooter /></>;
 }
