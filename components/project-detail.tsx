@@ -53,7 +53,7 @@ export default function ProjectDetail({ project }: { project: Project }) {
       <p className="eyebrow">{labels.input}</p><h2>{labels.how}</h2>
       <ol className="steps">{p.flow.map((item, i) => <li key={item.id}><span>{String(i + 1).padStart(2, "0")}</span>{text(item)}</li>)}</ol>
     </section>
-    {p.workflow && <section><p className="eyebrow">{labels.workflow}</p><h2>{labels.system}</h2><img className="workflow" src={p.workflow} alt={`${labels.system}: ${project.title}`} /></section>}
+    {p.workflow && <section><p className="eyebrow">{labels.workflow}</p><h2>{labels.system}</h2><img className={typeof p.workflow === "string" ? "workflow" : "workflow tall"} src={typeof p.workflow === "string" ? p.workflow : text(p.workflow)} alt={`${labels.system}: ${project.title}`} /></section>}
     <section><p className="eyebrow">{labels.tools}</p><ul className="ptags">{p.tools.map((tool) => <li key={tool}>{tool}</li>)}</ul></section>
     {p.documents && <section><p className="eyebrow">{labels.documentation}</p><div className="docs">{p.documents.map((doc) => <a href={doc.href} target="_blank" rel="noreferrer" key={doc.href}><span>{text(doc.label)}</span><b>PDF ↗</b></a>)}</div></section>}
     <section className="detail-contact"><p>{labels.similar}</p><a className="cta" href={whatsappLink(language, project.title)} target="_blank" rel="noreferrer">{labels.discuss} ↗</a></section>

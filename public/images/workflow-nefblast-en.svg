@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 940" width="720" height="940" font-family="Arial,sans-serif" role="img" aria-labelledby="t">
+<title id="t">From contact list to sent messages</title>
+<rect width="720" height="940" fill="#f4f5f7"/>
+<text x="28" y="54" font-size="22" font-weight="700" letter-spacing="3" fill="#0b7f5e">HOW NEFBLAST WORKS</text>
+<text x="28" y="102" font-size="34" font-weight="700" fill="#0d1117">From contact list to sent messages</text>
+<rect x="28" y="140" width="664" height="150" rx="22" fill="#fff" stroke="#e3e6eb" stroke-width="2"/>
+<circle cx="100" cy="215" r="48" fill="#e3f4ee"/>
+<g transform="translate(100 215)" fill="none" stroke="#0b7f5e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-26-26h20v20h-20zM6-26h20v20H6zM-26 6h20v20h-20z"/><path d="M8 8h6v6H8zM20 20h6v6h-6zM20 8h6M8 20v6"/></g>
+<text x="176" y="188" font-size="31" font-weight="700" fill="#0d1117"><tspan fill="#0b7f5e">1. </tspan>Link WhatsApp</text>
+<text x="176" y="230" font-size="26" fill="#5b6472">Sign in, then scan the QR code</text>
+<text x="176" y="263" font-size="26" fill="#5b6472">under Linked devices</text>
+<path d="M100 290v34m-9-10 9 10 9-10" fill="none" stroke="#0b7f5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="328" width="664" height="150" rx="22" fill="#fff" stroke="#e3e6eb" stroke-width="2"/>
+<circle cx="100" cy="403" r="48" fill="#e3f4ee"/>
+<g transform="translate(100 403)" fill="none" stroke="#0b7f5e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-20-28h26l14 14v42h-40zM6-28v14h14"/><path d="M-11-2h22M-11 8h22M-11 18h22M0-2v20"/></g>
+<text x="176" y="376" font-size="31" font-weight="700" fill="#0d1117"><tspan fill="#0b7f5e">2. </tspan>Upload contacts</text>
+<text x="176" y="418" font-size="26" fill="#5b6472">Import a CSV file and choose</text>
+<text x="176" y="451" font-size="26" fill="#5b6472">the name and phone columns</text>
+<path d="M100 478v34m-9-10 9 10 9-10" fill="none" stroke="#0b7f5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="516" width="664" height="150" rx="22" fill="#fff" stroke="#e3e6eb" stroke-width="2"/>
+<circle cx="100" cy="591" r="48" fill="#e3f4ee"/>
+<g transform="translate(100 591)" fill="none" stroke="#0b7f5e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-28-24h46v32h-28l-12 10V8h-6zM-18-12h26M-18-3h16"/><circle cx="16" cy="14" r="14" fill="#e3f4ee"/><path d="M16 7v7l6 3"/></g>
+<text x="176" y="564" font-size="31" font-weight="700" fill="#0d1117"><tspan fill="#0b7f5e">3. </tspan>Compose message</text>
+<text x="176" y="606" font-size="26" fill="#5b6472">Text or image with {nama},</text>
+<text x="176" y="639" font-size="26" fill="#5b6472">set a schedule and safe delay</text>
+<path d="M100 666v34m-9-10 9 10 9-10" fill="none" stroke="#0b7f5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="704" width="664" height="150" rx="22" fill="#fff" stroke="#e3e6eb" stroke-width="2"/>
+<circle cx="100" cy="779" r="48" fill="#e3f4ee"/>
+<g transform="translate(100 779)" fill="none" stroke="#0b7f5e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-28-26v54h56M-16 16V2M0 16V-10M16 16v-34"/></g>
+<text x="176" y="752" font-size="31" font-weight="700" fill="#0d1117"><tspan fill="#0b7f5e">4. </tspan>Send &amp; monitor</text>
+<text x="176" y="794" font-size="26" fill="#5b6472">Track progress, pause or stop,</text>
+<text x="176" y="827" font-size="26" fill="#5b6472">retry the failed ones</text>
+
+<text x="360" y="912" font-size="22" text-anchor="middle" fill="#5b6472">Random delays between messages help lower the risk of a block.</text>
+</svg>
